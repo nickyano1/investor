@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "mosaic": {
+      "type": "http",
+      "url": "https://env-lnbem2uxftrxj4pl.trial.cloud.strategy.com/collaboration/mcp/mosaic",
+      "headers": {
+        "X-MSTR-Username": "${MSTR_USERNAME}",
+        "X-MSTR-Password": "${MSTR_PASSWORD}"
+      }
+    }
+  }
+}
